@@ -1,2 +1,2 @@
 # worm-lung-evolution
-evolutionary code crature project
+evolutionary code creature project
