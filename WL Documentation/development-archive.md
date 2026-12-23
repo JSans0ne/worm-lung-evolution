@@ -1,6 +1,13 @@
 # Worm Lung — Development Archive
 
-Combined chronological archive of the four original development documents. All four checkpoint narratives, technical references, experiment results, tables, and original screenshots are preserved. Each part describes the state of development at its own checkpoint; later parts supersede earlier implementation guidance where applicable. This archive concludes at **Version 4.2.2 (December 13, 2026)** and does not document subsequent development.
+Combined chronological archive of the four original development documents. All four checkpoint narratives, technical references, experiment results, tables, and original screenshots are preserved. Each part describes the state of development at its own checkpoint; later parts supersede earlier implementation guidance where applicable. The four original development records conclude at **Version 4.2.2 (December 13, 2026)**. The subsequent Exhibition build is designated **V10 (Version 10)** and is the baseline for future development. The historical records retain their original version numbers; the technical changes between V4.2.2 and V10 are not documented in the four original records.
+
+## Current version convention
+
+- **V10 — Exhibition Version:** current development baseline and first Worm Lung source checkpoint imported into GitHub.
+- **V10.1, V10.2, etc.:** suggested labels for incremental development after the exhibition baseline.
+- **V11 and onward:** suggested labels for major future revisions.
+- Historical version labels remain unchanged. The V10 designation is a naming decision, not a claim that intervening versions are documented or that the source code has been modified.
 
 ## Contents
 
